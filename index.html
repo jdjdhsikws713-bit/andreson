@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Andreson — Личная страница</title>
+<meta name="description" content="Личная страница Andreson. История карьеры и деятельности на POINT-RP.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+ font-family:Arial,sans-serif;
+ color:#edf7ff;
+ min-height:100vh;
+ background:radial-gradient(ellipse at top,#174565 0%,#091a2b 48%,#050d18 100%);
+ overflow-x:hidden;
+}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+.flake{position:absolute;top:-15px;color:white;opacity:.7;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+header{max-width:1050px;margin:auto;padding:28px 22px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:900;letter-spacing:3px;font-size:22px}
+.year{color:#a9dafa;font-size:13px}
+main{max-width:900px;margin:45px auto;padding:20px}
+.hero,.panel,.career{
+ background:rgba(255,255,255,.075);
+ border:1px solid rgba(255,255,255,.15);
+ backdrop-filter:blur(18px);
+ -webkit-backdrop-filter:blur(18px);
+ border-radius:24px;
+ box-shadow:0 15px 50px rgba(0,0,0,.2);
+}
+.hero{text-align:center;padding:65px 25px}
+.eyebrow{color:#9dd8fa;letter-spacing:4px;font-size:12px}
+h1{font-size:clamp(42px,8vw,76px);letter-spacing:5px;margin:18px 0}
+.subtitle{color:#b9d4e7;line-height:1.8}
+.buttons{display:flex;justify-content:center;gap:13px;flex-wrap:wrap;margin-top:32px}
+.btn{
+ display:inline-block;text-decoration:none;color:white;
+ padding:15px 23px;border-radius:13px;
+ border:1px solid rgba(255,255,255,.25);
+ background:rgba(150,210,255,.13);
+ transition:.25s;font-weight:bold
+}
+.btn:hover{background:rgba(150,210,255,.28);transform:translateY(-3px)}
+.panel{padding:27px;margin-top:25px}
+h2{font-size:23px;margin-bottom:22px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.stat{background:rgba(255,255,255,.07);padding:20px;border-radius:15px}
+.stat strong{display:block;font-size:22px;margin-bottom:8px}
+.stat span{font-size:13px;color:#a9c7dc}
+.career{padding:25px;margin-top:14px}
+.entry{padding:17px 0;border-bottom:1px solid rgba(255,255,255,.1);line-height:1.7}
+.entry:last-child{border:0}
+.entry strong{display:block;font-size:16px}
+.date{font-size:13px;color:#a9c7dc}
+.status{font-size:13px;color:#9ed8f7}
+footer{text-align:center;color:#7796ac;font-size:12px;padding:40px 15px}
+@media(max-width:550px){
+ main{margin:15px auto;padding:13px}
+ .hero{padding:45px 16px}
+ .stats{grid-template-columns:1fr}
+ header{padding:20px}
+}
+</style>
+</head>
+<body>
+<div class="snow" id="snow"></div>
+<header>
+ <div class="logo">❄ ANDRESON</div>
+ <div class="year">NEW YEAR · 2027</div>
+</header>
+<main>
+<section class="hero">
+ <div class="eyebrow">PERSONAL PAGE · POINT-RP</div>
+ <h1>ANDRESON</h1>
+ <p class="subtitle">
+ Добро пожаловать на мою личную страницу!<br>
+ Здесь представлена история моей деятельности,<br>
+ должности и достижения на POINT-RP.
+ </p>
+ <div class="buttons">
+  <a class="btn" href="https://vk.ru/andresonnn" target="_blank" rel="noopener">ВКонтакте ↗</a>
+  <a class="btn" href="https://forum.point-rp.ru/members/andreson_grimm.30030/" target="_blank" rel="noopener">Форумный аккаунт ↗</a>
+ </div>
+</section>
+
+<section class="panel">
+ <h2>❄ Обо мне</h2>
+ <div class="stats">
+  <div class="stat">
+   <strong>10.06.2026</strong>
+   <span>Начало игры на проекте</span>
+  </div>
+  <div class="stat">
+   <strong>01.01.2027</strong>
+   <span>Дата окончания отчёта</span>
+  </div>
+ </div>
+</section>
+
+<section class="panel">
+ <h2>🛡 Администрация</h2>
+ <div class="career">
+  <div class="entry"><strong>🛡️ Helper [1 lvl]</strong><div class="date">21.08.2026 — 13.09.2026</div><div class="status">➔ Переведён</div></div>
+  <div class="entry"><strong>🔰 Admin 1 lvl</strong><div class="date">13.09.2026 — 18.09.2026</div><div class="status">➔ Повышен</div></div>
+  <div class="entry"><strong>⭐ Admin 2 lvl</strong><div class="date">18.09.2026 — 03.10.2026</div><div class="status">➔ Повышен</div></div>
+  <div class="entry"><strong>🌟 Admin 3 lvl</strong><div class="date">03.10.2026 — 28.10.2026</div><div class="status">➔ СЖ</div></div>
+ </div>
+</section>
+
+<section class="panel">
+ <h2>🎥 Медиа</h2>
+ <div class="career">
+  <div class="entry"><strong>🎥 Медиа [1 lvl]</strong><div class="date">02.11.2026 — 08.11.2026</div><div class="status">➔ Повышен</div></div>
+  <div class="entry"><strong>🎥 Медиа [2 lvl]</strong><div class="date">08.11.2026 — 17.11.2026</div><div class="status">➔ СЖ</div></div>
+ </div>
+</section>
+
+<section class="panel">
+ <h2>👑 Лидерские должности</h2>
+ <div class="career">
+  <div class="entry"><strong>🔪 Лидер Японской мафии</strong><div class="date">02.11.2026 — 07.11.2026</div><div class="status">➔ СЖ</div></div>
+  <div class="entry"><strong>🔪 Лидер Итальянской мафии</strong><div class="date">26.08.2026 — 02.09.2026</div><div class="status">➔ СЖ</div></div>
+  <div class="entry"><strong>🏛️ Лидер Правительства</strong><div class="date">19.12.2026 — По настоящее время</div><div class="status">➔ Действующий</div></div>
+ </div>
+</section>
+</main>
+<footer>
+ ❄ ANDRESON · PERSONAL PAGE · 2026–2027<br><br>
+ Made with ❄
+</footer>
+<script>
+const snow=document.getElementById('snow');
+for(let i=0;i<65;i++){
+ const f=document.createElement('span');
+ f.className='flake';
+ f.textContent='❄';
+ f.style.left=Math.random()*100+'%';
+ f.style.fontSize=(8+Math.random()*13)+'px';
+ f.style.animationDuration=(7+Math.random()*12)+'s';
+ f.style.animationDelay=(-Math.random()*15)+'s';
+ snow.appendChild(f);
+}
+</script>
+</body>
+</html>
